@@ -14,6 +14,6 @@ The Susceptible individuals are the one who are at high risk of being infected, 
 When formulating the stochastic spatial SIR model, there are two underlying assumptions. For the infection to occur the individuals in the population are observed to have changed their location at a given time interval. The population is characterized by Susceptible and Infected individuals move around. The following are the assumptions that are used for the formulation of the spatial SIR model. 
 
 1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_
-2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infection.
+2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections.
 
    
