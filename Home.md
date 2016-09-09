@@ -5,7 +5,7 @@ In this tutorial we will demonstrate the use of MASTER by using it to generate s
 1. develop a spatial SIR model (each S, I and R compartment having an associated RTO). 
 2. use the QRIOUS data to parameterize the spatial transition potential rates.
 
-The transmission potential from area "i" to area "j" is direct proportional to the amount of time that an individual living in area "i" spend near individuals in area "j" over a specified time interval. Likewise, the transmission potential from area "j" to  area "i" is proportional to the amount of time individuals living in area "j" spend near individuals living in area "i".  
+The transmission potential from area _**i**_ to area _**j**_ is direct proportional to the amount of time that an individual living in area _**I**_ spend near individuals in area _**j**_ over a specified time interval. Likewise, the transmission potential from area _**j**_ to  area _**I**_ is proportional to the amount of time individuals living in area _**j**_ spend near individuals living in area _**i**_.  
 
 
 **MODEL FORMULATION**
