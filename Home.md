@@ -1,1 +1,3 @@
 _**STOCHASTIC SPATIAL SIR MODEL**_
+
+{/beta_i
