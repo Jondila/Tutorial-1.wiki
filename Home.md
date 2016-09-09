@@ -5,7 +5,7 @@ In this tutorial we will demonstrate the use of MASTER by using it to generate s
 1. develop a spatial SIR model (each S, I and R compartment having an associated RTO). 
 2. use the QRIOUS data to parameterize the spatial transition potential rates.
 
-The Susceptible individuals are the one who are at high risk of being infected, Infected individuals are the one who are yet having the pathogen or virus and the Recovered or Removed individuals who are yet recovered from the disease or died of. Symbolically, Susceptible individuals are in **S** compartment, Infected individuals are in **I** compartment and Recovered/Removed individuals are in **R** compartment.The transmission potential from area _**i**_ to area _**j**_ is direct proportional to the amount of time that an individual living in area _**i**_ spend near individuals in area _**j**_ over a specified time interval. Likewise, the transmission potential from area _**j**_ to  area _**i**_ is proportional to the amount of time individuals living in area _**j**_ spend near individuals living in area _**i**_.  
+The Susceptible individuals are the one who are at high risk of being infected, Infected individuals are the one who are yet having the pathogen or virus and the Recovered or Removed individuals who are yet recovered from the disease or died of. Symbolically, Susceptible individuals are in **S** compartment, Infected individuals are in **I** compartment and Recovered/Removed individuals are in **R** compartment. The transmission potential from area _**i**_ to area _**j**_ is direct proportional to the amount of time that an individual living in area _**i**_ spend near individuals in area _**j**_ over a specified time interval. Likewise, the transmission potential from area _**j**_ to  area _**i**_ is proportional to the amount of time individuals living in area _**j**_ spend near individuals living in area _**i**_.  
 
 
 **MODEL FORMULATION**
@@ -15,9 +15,15 @@ When formulating the stochastic spatial SIR model, there are two underlying assu
 
 **ASSUMTIONS**
 
-1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at acertain rate /beta~i,j.
-2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections.
+1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at a certain transmission rate /beta~_i,j_ or /beta~_j,i_.
+2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections at a certain rate transmission rate /beta~_i,i_ or beta~_j,j_.
 
-From assumption 1 above we 
+From assumption 1 above we can explore the objectives by considering a model involving a number of distinct areas each of which is subject to the movement of infected individuals in different areas. We will choose only one equation resulted from this assumption because the two equations are symmetric. 
+
+\begin {I_i + S_j beta(i,j)-> I_i + I_j}}\end
+
+From assumption 2, 
+
+
 
    
