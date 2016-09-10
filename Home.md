@@ -13,17 +13,26 @@ The Susceptible individuals are the one who are at high risk of being infected, 
 
 When formulating the stochastic spatial SIR model, there are two underlying assumptions. For the infection to occur the individuals in the population are observed to have changed their location at a given time interval. The population is characterized by Susceptible and Infected individuals move around. The following are the assumptions that are used for the formulation of the spatial SIR model. 
 
-**ASSUMTIONS**
+##**ASSUMTIONS**##
 
 1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at a certain transmission rate /beta~_i,j_ or /beta~_j,i_.
 2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections at a certain rate transmission rate /beta~_i,i_ or beta~_j,j_.
 
-From assumption 1, we can explore the objectives by considering a model involving a number of distinct areas each of which is subject to the movement of infected individuals in different areas. We will choose only one equation resulted from this assumption because the two equations are symmetric. 
+From assumption 1, we can formulate the first reaction by considering a model involving a number of distinct areas each of which is subject to the movement of infected individuals in different areas. We will choose only one equation resulted from this assumption because the two equations are symmetric. 
 
-\begin {I_i + S_j beta(i,j)-> I_i + I_j}}\end
+\begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end or \begin{I_j + S_i  \rightarrow\beta~(i,j)  I_j + I_i}\end 
 
-From assumption 2, 
+From assumption 2, We can formulate the second reaction of the model by considering that the infected individuals remain in their home areas and cause infections to the susceptible population. We will also choose only one equation from this assumption because the two equations are symmetric.
+\begin{I_i + S_i \rightarrow\beta(i,i) 2I_i}\end or \begin{I_j + S_j \rightarrow\beta(j,j) 2I_j}\end
 
+Generally the spatial SIR  model will bear the two reactions as written here below;
+
+\begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end 
+
+\begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end 
+ 
+
+ 
 
 
    
