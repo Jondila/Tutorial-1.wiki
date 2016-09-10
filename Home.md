@@ -1,4 +1,4 @@
-**STOCHASTIC SPATIAL SIR MODEL**
+#**STOCHASTIC SPATIAL SIR MODEL**#
 
 In this tutorial we will demonstrate the use of MASTER by using it to generate simulation history under the stochastic spatial SIR model for infectious diseases. Through the outputs from MASTER we will demonstrate the use of R to visualize the simulated model from MASTER. Apart from that, the model will be used to parameterize QRIOUS data to justify the outputs from the simulations. We will demonstrate how to:
 
@@ -8,12 +8,10 @@ In this tutorial we will demonstrate the use of MASTER by using it to generate s
 The Susceptible individuals are the one who are at high risk of being infected, Infected individuals are the one who are yet having the pathogen or virus and the Recovered or Removed individuals who are yet recovered from the disease or died of. Symbolically, Susceptible individuals are in **S** compartment, Infected individuals are in **I** compartment and Recovered/Removed individuals are in **R** compartment. The transmission potential from area _**i**_ to area _**j**_ is direct proportional to the amount of time that an individual living in area _**i**_ spend near individuals in area _**j**_ over a specified time interval. Likewise, the transmission potential from area _**j**_ to  area _**i**_ is proportional to the amount of time individuals living in area _**j**_ spend near individuals living in area _**i**_.  
 
 
-**MODEL FORMULATION**
+##**MODEL FORMULATION**##
 
 
-When formulating the stochastic spatial SIR model, there are two underlying assumptions. For the infection to occur the individuals in the population are observed to have changed their location at a given time interval. The population is characterized by Susceptible and Infected individuals move around. The following are the assumptions that are used for the formulation of the spatial SIR model. 
-
-##**ASSUMTIONS**##
+When formulating the stochastic spatial SIR model, there are two underlying assumptions. For the infection to occur the individuals in the population are observed to have changed their location at a given time interval. The population is characterized by Susceptible and Infected individuals move around. The following are the assumptions that are used for the formulation of the spatial SIR model. The assumptions signify a movement between both susceptible population and infected population in different areas within the area of study. The following are the assumptions to formulate the equations of reaction for the spatial SIR model.  
 
 1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at a certain transmission rate /beta~_i,j_ or /beta~_j,i_.
 2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections at a certain rate transmission rate /beta~_i,i_ or beta~_j,j_.
@@ -30,6 +28,30 @@ Generally the spatial SIR  model will bear the two reactions as written here bel
 \begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end 
 
 \begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end 
+
+Note that the reactants S and I are subject to the location **i** and **j** irrespectively. The first reaction equation shows that a reaction can start from an infected individual in area **i** and end up in area **j**. The second reaction equation shows that a reaction starts in area **i** or **j** and ends up in the area where it started.
+We will use MASTER to simulate this model and R statistical software package to visualize the output for the spatial SIR model. 
+
+##**INPUT FILE**##
+
+We will describe the model and other information required to generate the simulated population size history by using a text file editor and run the input through MASTER. The steps to establish and manipulate MASTER are well explained through Tutorial 1 in Tim Vaughan's github. To see click the link https://github.com/tgvaughan/MASTER/wiki/Tutorial-1
+Having a thorough grasp of the tutorial above, we initiate the reaction with 1000 number of trajectories and the time for simulation being 100. We dictated to view the output file named with .json extension which will be saved in the BEAST working directory while Our output file will be called nz.json.
+
+CODES
+
+    
+
+
+
+
+
+
+
+
+
+
+
+ 
  
 
  
