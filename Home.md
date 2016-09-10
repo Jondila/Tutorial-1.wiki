@@ -37,7 +37,36 @@ We will use MASTER to simulate this model and R statistical software package to 
 We will describe the model and other information required to generate the simulated population size history by using a text file editor and run the input through MASTER. The steps to establish and manipulate MASTER are well explained through Tutorial 1 in Tim Vaughan's github. To see click the link https://github.com/tgvaughan/MASTER/wiki/Tutorial-1
 Having a thorough grasp of the tutorial above, we initiate the reaction with 1000 number of trajectories and the time for simulation being 100. We dictated to view the output file named with .json extension which will be saved in the BEAST working directory while Our output file will be called nz.json.
 
-CODES
+CODES 
+
+
+
+
+##OUTPUT VISUALIZATION USING R##
+
+Loading the output file into R requires the use of rjson package which is available from CRAN. Using the following commands rjson package can be installed from within R. For R users, this is the normal way whenever any package is required to perform a certain task within R platform.
+
+> install.packages('rjson')
+
+There after a set of steps proceeds for the rjson to be downloaded and  installed in R. We use the following command to ensure that rjson is downloaded installed and loaded to within R and is read to perform the required tasks meant for. 
+
+> library(rjson)
+
+Once this command is entered, a dialog box may appear asking the user to select from one of the available mirrors. After doing this, rjson will be automatically downloaded and installed. It must then be loaded using the following command:
+
+> library(rjson)
+
+Loading the output MASTER file in R depends on the drive where MASTER is operating through. There are several ways on how to load the file to the R platform. We define a variable nzsim which stores the output from MASTER. In this tutorial we use the following codes and a function within R called fromJSON to load the output MASTER.
+
+> nzsim <- fromJSON ("C:/path/to/nz.json")
+
+Once the variable is loaded without any problem we can identify the data variable names by the use of a  names function
+
+> names(nzsim) 
+ 
+
+
+
 
     
 
