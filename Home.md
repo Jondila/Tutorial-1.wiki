@@ -52,10 +52,6 @@ There after a set of steps proceeds for the rjson to be downloaded and  installe
 
 > library(rjson)
 
-Once this command is entered, a dialog box may appear asking the user to select from one of the available mirrors. After doing this, rjson will be automatically downloaded and installed. It must then be loaded using the following command:
-
-> library(rjson)
-
 Loading the output MASTER file in R depends on the drive where MASTER is operating through. There are several ways on how to load the file to the R platform. We define a variable nzsim which stores the output from MASTER. In this tutorial we use the following codes and a function within R called fromJSON to load the output MASTER.
 
 > nzsim <- fromJSON ("C:/path/to/nz.json")
