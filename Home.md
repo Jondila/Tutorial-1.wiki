@@ -58,7 +58,6 @@ QRIOUS - the company that sells anonymized mobile phone data.
 The matrix contains the average fraction of total time that individuals in location A spend in location B for all A and B in the available locations.
 The locations themselves are "Regional Tourism Organisations" or RTOs.
 
-An initial short-term goal might be to try to develop a spatial SIR model (each S, I and R compartment having an associated RTO) and using the QRIOUS data to parameterize the spatial transition rates.
 
 1.  READING THE CSV FILE IN R
 
