@@ -16,49 +16,36 @@ When formulating the stochastic spatial SIR model, there are two underlying assu
 1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at a certain transmission rate /beta~_i,j_ or /beta~_j,i_.
 2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections at a certain rate transmission rate /beta~_i,i_ or beta~_j,j_.
 
-From assumption 1, we can formulate the first reaction by considering a model involving a number of distinct areas each of which is subject to the movement of infected individuals in different areas. We will choose only one equation resulted from this assumption because the two equations are symmetric. 
+From assumption 1, we can formulate the first reaction by considering a model involving a number of distinct areas each of which is subject to the movement of infected individuals in different areas. We will choose only one equation resulted from this assumption because the two equations are symmetric.
 
-\begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end or \begin{I_j + S_i  \rightarrow\beta~(i,j)  I_j + I_i}\end 
+*I<sub>i</sub>+S<sub>j</sub>&#8594;I<sub>i</sub>+I<sub>j</sub>* 
+
+*I<sub>j</sub>+S<sub>i</sub>&#8594;I<sub>j</sub>+I<sub>i</sub>* 
 
 From assumption 2, We can formulate the second reaction of the model by considering that the infected individuals remain in their home areas and cause infections to the susceptible population. We will also choose only one equation from this assumption because the two equations are symmetric.
-\begin{I_i + S_i \rightarrow\beta(i,i) 2I_i}\end or \begin{I_j + S_j \rightarrow\beta(j,j) 2I_j}\end
 
-Generally the spatial SIR  model will bear the two reactions as written here below;
+*I<sub>i</sub>+S<sub>i</sub>&#8594;2I<sub>i</sub>*
 
-\begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end 
+*I<sub>j</sub>+S<sub>j</sub>&#8594;2I<sub>j</sub>*
 
-\begin{I_i + S_j  \rightarrow\beta~(i,j)  I_i + I_j}\end 
+From the two sets of equations, we choose one reaction from each assumption because, each set has identical equations and the only difference in them is observed at the place where the reaction begins to take place. Generally the spatial SIR  model will bear the two reactions as written here below;
+
+*I<sub>i</sub>+S<sub>j</sub>&#8594;I<sub>i</sub>+I<sub>j</sub>*
+
+*I<sub>i</sub>+S<sub>i</sub>&#8594;2I<sub>i</sub>*
 
 Note that the reactants S and I are subject to the location **i** and **j** irrespectively. The first reaction equation shows that a reaction can start from an infected individual in area **i** and end up in area **j**. The second reaction equation shows that a reaction starts in area **i** or **j** and ends up in the area where it started.
 We will use MASTER to simulate this model and R statistical software package to visualize the output for the spatial SIR model. 
 
-##**INPUT FILE**##
+##**SIMULATION**##
 
-We will describe the model and other information required to generate the simulated population size history by using a text file editor and run the input through MASTER. The steps to establish and manipulate MASTER are well explained through Tutorial 1 in Tim Vaughan's github. To see click the link https://github.com/tgvaughan/MASTER/wiki/Tutorial-1
-Having a thorough grasp of the tutorial above, we initiate the reaction with 1000 number of trajectories and the time for simulation being 100. We dictated to view the output file named with .json extension which will be saved in the BEAST working directory while Our output file will be called nz.json.
-
-CODES 
-
-
+We will describe the model and other information required to generate the simulated population size history by using a text file editor and run the input through MASTER. The steps to establish and manipulate MASTER are well explained through in Tim Vaughan's github. To view the tutorial please click the link https://github.com/tgvaughan/MASTER/wiki/Tutorial-1.
+Having a thorough grasp of the tutorial above, we initiate the reaction with 1000 number of trajectories and the time for simulation being 100. We dictated to view the output file named with .json extension which will be saved in the BEAST working directory called nz.json. The following are the codes to generate the output file which can be read through R.
 
 
 ##OUTPUT VISUALIZATION USING R##
 
-Loading the output file into R requires the use of rjson package which is available from CRAN. Using the following commands rjson package can be installed from within R. For R users, this is the normal way whenever any package is required to perform a certain task within R platform.
-
-> install.packages('rjson')
-
-There after a set of steps proceeds for the rjson to be downloaded and  installed in R. We use the following command to ensure that rjson is downloaded installed and loaded to within R and is read to perform the required tasks meant for. 
-
-> library(rjson)
-
-Loading the output MASTER file in R depends on the drive where MASTER is operating through. There are several ways on how to load the file to the R platform. We define a variable nzsim which stores the output from MASTER. In this tutorial we use the following codes and a function within R called fromJSON to load the output MASTER.
-
-> nzsim <- fromJSON ("C:/path/to/nz.json")
-
-Once the variable is loaded without any problem we can identify the data variable names by the use of a  names function
-
-> names(nzsim) 
+Loading the output file into R requires the use of rjson package which is available from CRAN. We use the same commands for installing rjson package following the tutorial referenced in simulation section . For R users, this is the normal way whenever any package is required to perform a certain task within R platform. Thereafter, a set of steps proceeds for the rjson to be downloaded and  installed in R. Following the tutorial We use the **library(rjson)** command to ensure that rjson is downloaded, installed and loaded to within R and is read to perform the required tasks meant for. Loading the output MASTER file in **R** depends on the drive where MASTER is operating through. There are several ways on how to load the file into R platform. We define a variable which stores the output from MASTER. In this tutorial we have used the same codes as in the tutorial of reference and a function within R called **fromJSON** to load the output MASTER. Once the variable is loaded without any problem we can identify the data variable names by the use of a  **names** function.
  
 
 
