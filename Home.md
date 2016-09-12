@@ -45,12 +45,21 @@ We will use MASTER to simulate this model and R statistical software package to 
 We will describe the model and other information required to generate the simulated population size history by using a text file editor and run the input through MASTER. The steps to establish and manipulate MASTER are well explained through in Tim Vaughan's github. To view the tutorial please click the link https://github.com/tgvaughan/MASTER/wiki/Tutorial-1.
 Having a thorough grasp of the tutorial above, we initiate the reaction with 1000 number of trajectories and the time for simulation being 100. We dictated to view the output file named with .json extension which will be saved in the BEAST working directory called nz.json. The following are the codes to generate the output file which can be read through R.
 
-##OUTPUT VISUALIZATION USING R##
+##**OUTPUT VISUALIZATION OF SIMULATED DATA USING R**##
 
 Loading the output file into R requires the use of rjson package which is available from CRAN. We use the same commands for installing rjson package following the tutorial referenced in simulation section . For R users, this is the normal way whenever any package is required to perform a certain task within R platform. Thereafter, a set of steps proceeds for the rjson to be downloaded and  installed in R. Following the tutorial We use the **library(rjson)** command to ensure that rjson is downloaded, installed and loaded to within R and is read to perform the required tasks meant for. Loading the output MASTER file in **R** depends on the drive where MASTER is operating through. There are several ways on how to load the file into R platform. We define a variable which stores the output from MASTER. In this tutorial we have used the same codes as in the tutorial of reference and a function within R called **fromJSON** to load the output MASTER. Once the variable is loaded without any problem we can identify the data variable names by the use of a  **names** function.
 
 
-    
+##**OUTPUT VISUALIZATION REAL DATA USING R**##
+
+QRIOUS - the company that sells anonymized mobile phone data.
+
+The matrix contains the average fraction of total time that individuals in location A spend in location B for all A and B in the available locations.
+The locations themselves are "Regional Tourism Organisations" or RTOs.
+
+An initial short-term goal might be to try to develop a spatial SIR model (each S, I and R compartment having an associated RTO) and using the QRIOUS data to parameterize the spatial transition rates    
+
+
 
 
 
