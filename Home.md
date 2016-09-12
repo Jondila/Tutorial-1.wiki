@@ -13,8 +13,8 @@ The Susceptible individuals are the one who are at high risk of being infected, 
 
 When formulating the stochastic spatial SIR model, there are two underlying assumptions. For the infection to occur the individuals in the population are observed to have changed their location at a given time interval. The population is characterized by Susceptible and Infected individuals move around. The following are the assumptions that are used for the formulation of the spatial SIR model. The assumptions signify a movement between both susceptible population and infected population in different areas within the area of study. The following are the assumptions to formulate the equations of reaction for the spatial SIR model.  
 
-1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at a certain transmission rate /beta~_i,j_ or /beta~_j,i_.
-2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections at a certain rate transmission rate /beta~_i,i_ or beta~_j,j_.
+1. An infected individual from area _**i**_ can spend time in area _**j**_ and cause infections in area _**j**_. Likewise an individual from area _**j**_ spends time in area _**i**_ and cause infections in area _**j**_ at a certain transmission rate call &#946;<sub>ij</sub> or &#946;<sub>ji</sub>
+2. Individuals in area _**i**_  and _**j**_ can spend all the time in their areas of residence and cause infections at a certain transmission rate call &#946;<sub>ii</sub> or &#946;<sub>jj</sub>
 
 From assumption 1, we can formulate the first reaction by considering a model involving a number of distinct areas each of which is subject to the movement of infected individuals in different areas. We will choose only one equation resulted from this assumption because the two equations are symmetric.
 
@@ -41,7 +41,6 @@ We will use MASTER to simulate this model and R statistical software package to 
 
 We will describe the model and other information required to generate the simulated population size history by using a text file editor and run the input through MASTER. The steps to establish and manipulate MASTER are well explained through in Tim Vaughan's github. To view the tutorial please click the link https://github.com/tgvaughan/MASTER/wiki/Tutorial-1.
 Having a thorough grasp of the tutorial above, we initiate the reaction with 1000 number of trajectories and the time for simulation being 100. We dictated to view the output file named with .json extension which will be saved in the BEAST working directory called nz.json. The following are the codes to generate the output file which can be read through R.
-
 
 ##OUTPUT VISUALIZATION USING R##
 
