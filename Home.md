@@ -51,7 +51,7 @@ Loading the output file into R requires the use of rjson package which is availa
 
 
 
-##**OUTPUT VISUALIZATION REAL DATA USING R**##
+##**OUTPUT VISUALIZATION FOR REAL DATA USING R**##
 
 QRIOUS - the company that sells anonymized mobile phone data.
 
